@@ -1,0 +1,4 @@
+# One URL per line. Lines starting with # are ignored.
+https://example.ae/en-ae/products/oud-perfume
+https://example.ae/ar-ae/products/oud-perfume
+https://example.ae/collections/perfumes
